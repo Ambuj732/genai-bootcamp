@@ -1,4 +1,6 @@
 import sys
+from datetime import datetime
+from pathlib import Path
 from chatbot import GeminiClient
 
 # Ensure clean UTF-8 encoding support across all terminals
@@ -7,6 +9,24 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
+
+
+# Path for conversation log file
+CONVERSATION_FILE = Path(__file__).resolve().parent / "conversation.txt"
+
+
+def append_to_conversation(prompt: str, response: str):
+    """
+    Appends a prompt and AI response to conversation.txt with timestamp.
+    """
+    try:
+        with open(CONVERSATION_FILE, "a", encoding="utf-8") as file:
+            file.write(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}]\n")
+            file.write(f"User Prompt : {prompt}\n\n")
+            file.write(f"AI Response :\n{response}\n")
+            file.write("-" * 60 + "\n\n")
+    except Exception as e:
+        print(f"[!] Failed to save conversation: {e}")
 
 
 def display_menu():
@@ -60,6 +80,7 @@ def main():
                 print("\n" + "-" * 40)
                 print(answer)
                 print("-" * 40)
+                append_to_conversation(prompt, answer)
             else:
                 print("[!] Question cannot be empty.")
 
@@ -70,6 +91,7 @@ def main():
             print("\n" + "=" * 50)
             print(answer)
             print("=" * 50)
+            append_to_conversation("[Python Interview Question]", answer)
 
         elif choice == "3":
             print("\n--- 3. JavaScript Interview Question & Answer ---")
@@ -78,6 +100,7 @@ def main():
             print("\n" + "=" * 50)
             print(answer)
             print("=" * 50)
+            append_to_conversation("[JavaScript Interview Question]", answer)
 
         elif choice == "4":
             print("\n--- 4. Explain Code ---")
@@ -88,6 +111,7 @@ def main():
                 print("\n" + "=" * 50)
                 print(explanation)
                 print("=" * 50)
+                append_to_conversation(f"[Explain Code]\n{code}", explanation)
             else:
                 print("[!] No code provided.")
 

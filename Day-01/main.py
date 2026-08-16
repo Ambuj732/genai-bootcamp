@@ -1,11 +1,7 @@
-# ==========================================
-# Day 01 - Quote Generator Project
-# ==========================================
-
-# 1. List: Category items
+# 1. List: Category items -> JS Array
 categories = ["Motivation", "Success", "Coding"]
 
-# 2. Dictionary: Quotes mapped to category names
+# 2. Dictionary: Quotes mapped to category names -> Python Dict is similar to JS Object
 quotes_dict = {
     "Motivation": "The only way to do great work is to love what you do.",
     "Success": "Success is the sum of small efforts repeated every day.",
@@ -14,7 +10,6 @@ quotes_dict = {
 
 # 3. Function: Fetch and display quote based on category selection
 def get_quote_by_index(choice_index):
-    # 4. If-Else: Input validation and category lookup
     if 1 <= choice_index <= len(categories):
         category = categories[choice_index - 1]
         quote = quotes_dict.get(category)

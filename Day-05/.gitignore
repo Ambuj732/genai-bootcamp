@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+logs/*.log
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class

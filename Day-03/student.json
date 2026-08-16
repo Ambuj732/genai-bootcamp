@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Aarav Sharma",
+        "course": "Generative AI",
+        "grade": "A"
+    },
+    {
+        "id": 2,
+        "name": "Priya Patel",
+        "course": "Machine Learning",
+        "grade": "A+"
+    },
+    {
+        "id": 3,
+        "name": "Rohan Verma",
+        "course": "Full Stack AI",
+        "grade": "B+"
+    },
+    {
+        "id": 4,
+        "name": "Sneha Reddy",
+        "course": "Deep Learning",
+        "grade": "A"
+    },
+    {
+        "id": 5,
+        "name": "Vikram Singh",
+        "course": "Data Science",
+        "grade": "A"
+    }
+]

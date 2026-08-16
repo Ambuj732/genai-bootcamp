@@ -1,0 +1,21 @@
+[
+    {
+        "name": "Ambuj",
+        "experience": 2,
+        "skills": [
+            "React",
+            "Node"
+        ]
+    },
+    {
+        "name": "Satyam",
+        "experience": 3,
+        "skills": [
+            "Python",
+            "LangChain",
+            "RAG"
+        ],
+        "favorite_llm": "Gemini",
+        "role": "AIEngineer"
+    }
+]

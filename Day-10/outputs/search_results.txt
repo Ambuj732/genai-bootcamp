@@ -1,0 +1,37 @@
+============================================================
+AI SEMANTIC SEARCH - ASSIGNMENT 4 & 5 OUTPUTS
+Embedding Backend: sentence-transformers
+Documents Indexed: 13
+============================================================
+
+Query 1: Backend JavaScript
+------------------------------------------------------------
+Best Match: 0.60  Node.js is used for backend. It runs JavaScript on the server to build scalable network apps.
+Top 3 Results:
+  0.60  Node.js is used for backend. It runs JavaScript on the server to build scalable network apps.
+  0.46  React builds user interfaces using reusable components and a virtual DOM for frontend web apps.
+  0.29  Express builds REST APIs quickly on top of Node.js using lightweight routing and middleware.
+
+Query 2: Database
+------------------------------------------------------------
+Best Match: 0.44  MongoDB stores documents in a flexible NoSQL database for fast querying and persistence.
+Top 3 Results:
+  0.44  MongoDB stores documents in a flexible NoSQL database for fast querying and persistence.
+  0.23  GraphQL lets clients request the exact data they need through a single strongly typed API endpoint.
+  0.18  Python powers AI, machine learning, and data science with rich libraries for deep learning and NLP.
+
+Query 3: Authentication
+------------------------------------------------------------
+Best Match: 0.59  OAuth provides delegated authorization so applications can authenticate users safely without sharing passwords.
+Top 3 Results:
+  0.59  OAuth provides delegated authorization so applications can authenticate users safely without sharing passwords.
+  0.53  JWT Authentication secures APIs with compact, digitally signed stateless tokens for user login.
+  0.15  REST API defines stateless web services using standard HTTP methods like GET, POST, PUT, and DELETE.
+
+Query 4: Containerization
+------------------------------------------------------------
+Best Match: 0.65  Docker packages applications and dependencies into portable containers for containerization and consistent deployment.
+Top 3 Results:
+  0.65  Docker packages applications and dependencies into portable containers for containerization and consistent deployment.
+  0.50  Kubernetes orchestrates, deploys, and scales containerized applications automatically across server clusters.
+  0.27  React builds user interfaces using reusable components and a virtual DOM for frontend web apps.

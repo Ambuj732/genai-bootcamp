@@ -1,0 +1,25 @@
+Node.js is used for backend. It runs JavaScript on the server to build scalable network apps.
+
+React builds user interfaces using reusable components and a virtual DOM for frontend web apps.
+
+MongoDB stores documents in a flexible NoSQL database for fast querying and persistence.
+
+Express builds REST APIs quickly on top of Node.js using lightweight routing and middleware.
+
+JWT Authentication secures APIs with compact, digitally signed stateless tokens for user login.
+
+OAuth provides delegated authorization so applications can authenticate users safely without sharing passwords.
+
+Docker packages applications and dependencies into portable containers for containerization and consistent deployment.
+
+Kubernetes orchestrates, deploys, and scales containerized applications automatically across server clusters.
+
+Python powers AI, machine learning, and data science with rich libraries for deep learning and NLP.
+
+REST API defines stateless web services using standard HTTP methods like GET, POST, PUT, and DELETE.
+
+GraphQL lets clients request the exact data they need through a single strongly typed API endpoint.
+
+Vector embeddings represent text meaning as numerical vectors so semantic search can compare similarity.
+
+RAG (Retrieval-Augmented Generation) retrieves relevant documents via vector search to ground LLM answers.

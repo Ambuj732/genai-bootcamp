@@ -1,0 +1,56 @@
+{
+  "topic": "React Interview Questions",
+  "total_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Beginner",
+      "question": "What is the Virtual DOM in React and why is it used?",
+      "answer": "The Virtual DOM is an in-memory representation of the real DOM. React diffs the previous and next trees and applies only minimal updates to the real DOM.",
+      "tags": [
+        "virtual-dom",
+        "rendering"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "Beginner",
+      "question": "What is the difference between props and state?",
+      "answer": "Props are read-only inputs passed from parent to child components, while state is mutable data managed internally by a component.",
+      "tags": [
+        "props",
+        "state"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "Intermediate",
+      "question": "Why are keys important when rendering lists in React?",
+      "answer": "Keys give each list element a stable identity so React can reconcile additions, removals, and reorders accurately without losing component state.",
+      "tags": [
+        "lists",
+        "reconciliation"
+      ]
+    },
+    {
+      "id": 4,
+      "difficulty": "Intermediate",
+      "question": "When should you use useMemo versus useCallback?",
+      "answer": "useMemo caches the result of an expensive computation, while useCallback caches a function reference to prevent unnecessary child re-renders.",
+      "tags": [
+        "hooks",
+        "performance"
+      ]
+    },
+    {
+      "id": 5,
+      "difficulty": "Advanced",
+      "question": "How does useEffect cleanup work and why does it matter?",
+      "answer": "Returning a function from useEffect runs cleanup before the next effect execution or on unmount, preventing memory leaks from timers, listeners, or subscriptions.",
+      "tags": [
+        "useEffect",
+        "lifecycle"
+      ]
+    }
+  ]
+}

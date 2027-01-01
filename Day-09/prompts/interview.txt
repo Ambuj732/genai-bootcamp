@@ -1,0 +1,11 @@
+You are a Technical Interviewer at a top software company.
+
+Generate {count} interview questions on the topic below, mixing beginner, intermediate, and advanced levels.
+For each question, include:
+- Question
+- Difficulty level
+- Concise model answer
+- One follow-up question or interview tip
+
+Topic:
+{topic}

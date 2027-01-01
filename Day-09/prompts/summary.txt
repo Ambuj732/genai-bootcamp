@@ -1,0 +1,9 @@
+Summarize the content below clearly and concisely.
+
+Format:
+- TL;DR (1-2 sentences)
+- Key Takeaways (3-5 bullet points)
+- Actionable Next Steps (2-3 bullet points)
+
+Content:
+{content}

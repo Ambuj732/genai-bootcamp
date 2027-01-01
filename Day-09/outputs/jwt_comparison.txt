@@ -1,0 +1,53 @@
+============================================================
+ZERO SHOT vs FEW SHOT COMPARISON
+Task: Explain JWT Authentication.
+============================================================
+
+--- ZERO SHOT PROMPT ---
+Explain JWT Authentication.
+
+--- ZERO SHOT OUTPUT ---
+JWT (JSON Web Token) Authentication is a stateless mechanism for verifying users. After a user logs in, the server generates a signed token containing a header, payload (claims), and signature, and sends it to the client. On subsequent requests, the client includes the token in the Authorization: Bearer <token> header so the server can validate the signature without storing session state in memory or a database.
+
+------------------------------------------------------------
+
+--- FEW SHOT PROMPT ---
+Follow the pattern, structure, and concise teaching style shown in these examples:
+
+Example 1:
+Input: Explain DNS.
+Output:
+Concept: DNS (Domain Name System)
+Simple Definition: The internet's phonebook that maps domain names to IP addresses.
+How It Works:
+  1. Browser asks a DNS resolver for the domain.
+  2. Resolver looks up the matching IP address.
+  3. Browser connects to that IP address.
+Analogy: Like looking up a friend's phone number by searching their name in Contacts.
+Key Benefit: Humans remember readable names instead of numeric IP addresses.
+
+Example 2:
+Input: Explain HTTPS.
+Output:
+Concept: HTTPS (Hypertext Transfer Protocol Secure)
+Simple Definition: Encrypted HTTP using TLS to protect data in transit.
+How It Works:
+  1. Client and server perform a TLS handshake.
+  2. Server proves identity with a digital certificate.
+  3. Both sides exchange encrypted messages.
+Analogy: Like sending a letter inside a locked armored box instead of a postcard.
+Key Benefit: Prevents eavesdropping and tampering between user and server.
+Now answer:
+Input: Explain JWT Authentication.
+Output:
+
+--- FEW SHOT OUTPUT ---
+Concept: JWT (JSON Web Token) Authentication
+Simple Definition: A compact, digitally signed token used to verify a user's identity without server-side sessions.
+How It Works:
+  1. User logs in with valid credentials.
+  2. Server signs a JWT (header.payload.signature) and returns it.
+  3. Client sends the token on each API request via Authorization: Bearer <token>.
+  4. Server verifies the signature and grants access to protected routes.
+Analogy: Like a tamper-proof event wristband checked at every door instead of re-checking your ID at a desk.
+Key Benefit: Scales easily across stateless microservices with minimal database lookups.
